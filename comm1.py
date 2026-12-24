@@ -1,5 +1,5 @@
 def calculate_commission(sales_amount):
-    commission_rate = 0.12
+    commission_rate = 0.20
     commission = sales_amount * commission_rate
     return commission
 
